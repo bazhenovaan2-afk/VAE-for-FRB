@@ -1,0 +1,43 @@
+rho_idx_all : 0.1670
+rho_idx_nc  : 0.1779
+
+=== 1/9, ===
+rho_vae_all : 0.1339
+rho_vae_nc  : 0.1459
+
+=== 2/9, ===
+rho_vae_all : 0.1395
+rho_vae_nc  : 0.1998
+
+=== 3/9, ===
+rho_vae_all : 0.1339
+rho_vae_nc  : 0.1542
+
+=== 4/9, ===
+rho_vae_all : 0.1236
+rho_vae_nc  : 0.1583
+
+=== 5/9, ===
+rho_vae_all : 0.0996
+rho_vae_nc  : 0.1438
+
+=== 6/9, ===
+rho_vae_all : 0.1252
+rho_vae_nc  : 0.1756
+
+=== 7/9, ===
+rho_vae_all : 0.1213
+rho_vae_nc  : 0.1455
+
+=== 8/9, ===
+rho_vae_all : 0.1338
+rho_vae_nc  : 0.1873
+
+=== 9/9, ===
+rho_vae_all : 0.1282
+rho_vae_nc  : 0.1809
+
+итоговые параметры
+rho_vae_all : 0.1266 ± 0.0110
+rho_vae_nc  : 0.1657 ± 0.0195
+recon_err   : 0.01973 ± 0.00046
